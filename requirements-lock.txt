@@ -53,7 +53,7 @@ streamlit==1.65.0
 tokenizers==0.23.2
 toml==0.10.2
 tqdm==4.70.1
-transformers==5.19.0
+transformers==5.25.0
 typer==0.27.3
 typing_extensions==4.16.0
 urllib3==2.8.0
